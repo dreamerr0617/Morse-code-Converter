@@ -1,10 +1,10 @@
-# 📡 Morse Code Converter (모스 부호 변환기)
+# 📡 모스 부호 변환기
 
 파이썬(Python)과 Tkinter GUI 라이브러리를 활용하여 만든 **영문 알파벳 ↔ 모스 부호 양방향 변환 프로그램**입니다.
 
 ---
 
-## ✨ 주요 기능 (Features)
+## ✨ 주요 기능
 
 - **영어 텍스트 → 모스 부호 변환**: 알파벳, 숫자 및 주요 특수문자를 모스 부호로 변환합니다. (단어 간 공백은 구분을 위해 3칸 공백으로 처리)
 - **모스 부호 → 영어 텍스트 변환**: 모스 부호(점과 선)를 알파벳 및 숫자로 역변환합니다.
@@ -14,7 +14,7 @@
 
 ---
 
-## 🛠 지원 문자 (Supported Characters)
+## 🛠 지원 문자
 
 - **알파벳**: `A-Z` (대소문자 구분 없이 자동 대문자 변환)
 - **숫자**: `0-9`
@@ -22,22 +22,11 @@
 
 ---
 
-## 🖥️ 스크린샷 (Screenshots)
-
-> *(프로그램 실행 결과 스크린샷 이미지를 등록 후 아래 링크를 수정해 주세요)*
-> 
-> ![Morse Code Converter GUI](https://via.placeholder.com/450x400?text=Morse+Code+Converter+GUI)
+## 🖥️ 실제 실행화면
+<img width="556" height="525" alt="화면 캡처 2026-08-07 171525" src="https://github.com/user-attachments/assets/29b8aeb5-f3f0-4000-88f9-47de18e80f71" />
+<img width="556" height="531" alt="s" src="https://github.com/user-attachments/assets/064d9138-bf0a-4abb-aaee-1959bdb0ba2e" />
 
 ---
 
-## 🚀 시작하기 (Getting Started)
-
-### 요구 사항 (Prerequisites)
+## 요구 사항
 - Python 3.x 지원 (Tkinter는 파이썬 기본 표준 라이브러리에 포함되어 있어 별도 설치가 필요 없습니다.)
-
-### 실행 방법 (How to Run)
-
-1. 리포지토리를 클론(Clone)합니다:
-   ```bash
-   git clone [https://github.com/your-username/morse-code-converter.git](https://github.com/your-username/morse-code-converter.git)
-   cd morse-code-converter
